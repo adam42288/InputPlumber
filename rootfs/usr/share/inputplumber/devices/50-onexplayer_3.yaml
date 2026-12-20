@@ -67,4 +67,4 @@ target_devices:
   - keyboard
 
 # The ID of a device event mapping in the 'capability_maps' folder
-capability_map_id: oxp9
+capability_map_id: oxp10

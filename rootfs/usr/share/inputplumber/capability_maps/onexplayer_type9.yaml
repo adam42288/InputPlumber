@@ -11,12 +11,6 @@ name: OneXPlayer Type 9
 # Unique identifier of the capability mapping
 id: oxp9
 
-# Verification (ONEXPLAYER 3):
-#   ONEX: evtest reports LeftCtrl+LeftAlt+LeftMeta on HID 1a86:fe00.
-#   Keyboard: evtest reports LeftCtrl+LeftMeta+O on HID 1a86:fe00.
-#   Home: no evdev event; OXP HID interface 2 reports vendor button ID 0x24,
-#     which the OXP HID driver translates to gamepad Keyboard.
-
 # List of mapped events that are activated by a specific set of activation keys.
 mapping:
   - name: ONEX
